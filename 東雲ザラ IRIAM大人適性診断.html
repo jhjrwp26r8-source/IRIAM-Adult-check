@@ -1,0 +1,63 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IRIAM 大人適性診断</title><style>*{box-sizing:border-box}body{margin:0;background:#faf8f3;color:#30282a;font-family:system-ui,sans-serif;line-height:1.8}main{max-width:620px;margin:30px auto;padding:24px}header{text-align:center;border-bottom:2px solid #b39b68;margin-bottom:25px}h1,h2{font-family:serif;color:#781c2e}h1{font-size:30px}section{background:white;border:1px solid #ded4c1;padding:24px;border-radius:12px}button,input,select{font:inherit;width:100%;padding:13px;margin:7px 0;border-radius:7px;border:1px solid #b39b68}button{background:#781c2e;color:white;cursor:pointer}button.secondary{background:white;color:#781c2e}progress{width:100%;accent-color:#781c2e}textarea{width:100%;min-height:180px;font:inherit;padding:10px}small{display:block;color:#766d65}footer{text-align:center;margin-top:20px;font-size:12px} .score{font-size:42px;color:#781c2e;text-align:center;font-family:serif}</style><main><header><small>東雲ザラ presents</small><h1>IRIAM 大人適性診断</h1><p>― 成人していることと、大人であることは別です。―</p></header><section id="screen"></section><footer>本診断は娯楽を目的としたものであり、科学的・心理学的な評価ではありません。入力内容はサーバーに送信・保存されません。</footer></main><script>
+const listener=`顔文字だけのコメントを連投したことがある。
+推しからﾄｺｷﾞｭｰを許されたら幸せな気持ちになる。
+成人してから「おぎゃあ」や、それに類する絵文字をコメントしたことがある。
+嫁こなを投げる時、他のギフトを投げるよりも体温が上がっていると思う。
+バイバイのギフトを使うと興奮する。
+配信を退出するとき、必ず理由を説明する。
+配信の邪魔にならないよう、ギフトの演出時間は短いものを極力使うべきだ。
+コメントを拾ってもらえず、同じコメントを再送したこと、または読み落としを指摘したことがある。
+自身が体調不良であることは、まず配信主に報告した方が良い。
+コメント欄で自分とは違う考えを述べてる他のリスナーがいた時、異論として自分の考えもコメントしたことがある。
+自分の見ている配信へ初見が入ってきたら、性別を確認する。
+1000pt星1ﾊﾞｯｼﾞと200pt星1ﾊﾞｯｼﾞではどちらが偉いかは言うまでもなく、尊重されるべきだ。
+何かあったらまずは古参の私に相談するのがスジとちゃいますのん？
+私の推しは顔出しだけでも配信へ行ってあげなければきっと悲しむだろう。
+配信の雰囲気やリズムを壊す力が私にはあり、基本的に退出などは無言でやり過ごしたい。
+一見するとなんてことはないが、実は自分と配信主にしか分からない連想が秘められているコメントで、それを送って心を満たしたことがある。
+配信主には秘密だが、画録を撮って保存している。
+ギフトを投げた後、ライバーの反応に不満を抱いたことがある。
+推しに嫉妬してもらうために、他のライバーを褒めたことがある。
+推しが誰の枠に遊びに行っているか確認したことがある。
+推しの配信へよく来る異性の配信者に対し、裏で推しが苦言を呈しているのを見ると強い安心感をおぼえる。
+しばらく行ってなかった配信に行くと、歓迎されて話題の中心になれて嬉しいし、それを期待する。
+DMの返信や自分の推しに関するポストへの反応などが無いのに、Xを更新されると心が揺れ動く。
+特定のライバーに気付いてもらうために、お気持ちポストをしたことがある。
+推し変を宣言したことがある。
+事務所勢の不祥事を見聞きすると、興奮する。
+推しに恋人ができたら裏切られたと感じると思う。
+どう考えても自分は合理的なアドバイスをしたが、配信主はそれに従わなかった。それに対し、自分とは価値観が違うかバカなのだと思ったことがある。
+自分が応援をやめたライバーのランクが下がって愉悦を覚えたことがある。
+IRIAMで起きた揉め事について、自分にも原因があったと考えたことがほとんどない。`.split('\n');
+const streamer=`成人したリスナーたちにはよちよちから始まり、いずれは自分なしでは生きていけない体にして飼いたいと思う。
+リスナー側に居る時でも、自身のキャラクターである語尾は外さない。
+異性のリスナーから貰う嫁こなは、ほかのギフトとは違う特別なものである。
+IRIAMのギフトはキモいものが多いと思う。
+最終的にはIRIAMライバーを職業にして生活したい。
+おはVやメンテ祭りといったものにはあるべき姿があり、分かっていないライバーが多いと思う。
+準備中は配信へ、来るな。
+初見が来ると、まず性別を確認する。
+ポイント回収と知った途端、その初見は何か別の生き物に見える。
+初見が来たらプロフィールを見て、課金をしてくれそうかどうかのスクリーニングをすることは欠かせない。
+リスナーのリアアバは知れるものなら知りたい。
+リスナーからガチ恋をされたい。
+リスナーの恋愛感情に気付きながら、応援を継続してもらうために曖昧な態度を取り続けることは、ライバーとして必要なテクニックである。
+リスナーに恋人ができたと聞いて、今後のギフト額が心配になったことがある。
+自枠のリスナーが他枠で投げたギフトの額を確認したことがある。
+リスナーが他の配信へ遊びに行くことは浮気です。
+自身の配信に同性の配信者が遊びに来ると、自身のリスナーを取られることを強く懸念し追い出したくなる。
+ギフトが飛ばないと配信中に機嫌が悪くなってしまう。
+ギフトを投げないリスナーは、居る価値がほとんどない。コメントや同接は大前提なので、価値勘定には入りません。
+高額ギフターの迷惑行為を、ギフト額を理由に黙認したことがある。
+リスナーへ罪悪感をもたせるようなランク維持のお願いや、ランク落ち時に悲しい振る舞いを見せて罪悪感を誘ったことがある。
+他の配信へ遊びに行った際、自分がライバーであることには気付いてほしい。
+自分の配信時間と重なる時間帯に配信を始めた仲の良いライバーに対し、少々配慮が足りないと思う。
+事務所勢の不祥事を見聞きすると、興奮する。
+同期のライバーのランクが下がって安心したことがある。
+自分よりランクが低いライバーを見ると、自分の方がライバーとして上なのだと思う。
+自分の配信が伸びない原因を、リスナーの応援不足だと考えたことがある。
+リスナーとの揉め事について、自分に都合の良い部分だけを他人に説明したことがある。
+自分はリスナーに夢や幸せを与えている側の人間だ。
+IRIAM婚したい。`.split('\n');
+const ranks=['極めて良識ある大人','合格・まともな大人','経過観察','あなたは少しやばいです。','あなたはかなりやばいです。','あなたは大変やばいです。'];const comments=[['おめでとうございます。現実社会の常識を維持したままIRIAMを楽しめています。','多少IRIAMに染まっていますが、まだ世間一般の常識が通用するようです。','IRIAMを楽しんでいるようですが、IRIAM側もあなたを楽しめているかは不明です。','あなたが感じている親密さについて、相手方との認識のすり合わせを推奨いたします。','あなたが応援しているのはライバーではなく、ライバーから愛されている自分である可能性があります。'],['配信者である以前に、一人の人間としての良識をお持ちのようです。','現時点では、リスナーと健全な関係を構築できているようです。','IRIAMにおける人気と、人間としての魅力を混同しないようご注意ください。','リスナーはあなたの所有物でも、従業員でもございません。','あなたが維持すべきなのは、ランクよりも人間としての品位かもしれません。']];comments.forEach(a=>a.push('誠に残念ながら、当診断はあなたのような方を想定して作成されました。'));
+let name='',mode=0,i=0,answers=[];const s=document.getElementById('screen');const course=()=>mode?'配信者編':'リスナー編';function home(){s.innerHTML='<form><label>あなたのお名前<input required maxlength="30" placeholder="IRIAMでのお名前" id="name"></label><label>診断コース<select id="mode"><option value="0">リスナー編</option><option value="1">配信者編</option></select></label><small>全30問・3択式</small><button>診断をはじめる</button></form>';s.querySelector('form').onsubmit=e=>{e.preventDefault();name=s.querySelector('#name').value.trim();if(!name)return;mode=Number(s.querySelector('#mode').value);i=0;answers=[];question()}}function question(){s.innerHTML=`<small>${course()}　第${i+1}問 / 30問</small><progress max="30" value="${i}"></progress><h2 id="q"></h2><div id="choices"></div><button class="secondary" id="back">前の質問へ</button>`;s.querySelector('#q').textContent=(mode?streamer:listener)[i];['ある・当てはまる','多少ある・当てはまる','ない・当てはまらない'].forEach((a,j)=>{let b=document.createElement('button');b.textContent=a;if(answers[i]===j+1)b.style.outline='3px solid #b39b68';b.onclick=()=>{answers[i]=j+1;i++;i===30?result():question()};s.querySelector('#choices').append(b)});s.querySelector('#back').disabled=i===0;s.querySelector('#back').onclick=()=>{i--;question()}}function result(){let score=answers.reduce((a,b)=>a+b,0),r=[85,75,65,55,45,30].findIndex(x=>score>=x);s.innerHTML='<small>診断結果</small><h2 id="person"></h2><div class="score"></div><h2 id="rank"></h2><p id="comment"></p><label>診断ポスト<textarea id="post" readonly></textarea></label><button id="copy">診断ポストをコピー</button><small id="status" role="status"></small><button id="share">Xで結果をポストする</button><button class="secondary" id="retry">もう一度診断する</button>';s.querySelector('#person').textContent=name+' 様 ／ '+course();s.querySelector('.score').textContent=score+' / 90 点';s.querySelector('#rank').textContent=ranks[r];s.querySelector('#comment').textContent=comments[mode][r];let url=location.protocol.startsWith('http')?location.href.split(/[?#]/)[0]:'';let post=`IRIAM大人適性診断【${course()}】\n${name}：${score}点／90点\n判定：${ranks[r]}\n${comments[mode][r]}\n#IRIAM大人適性診断\n${url}`.trim();let t=s.querySelector('#post');t.value=post;s.querySelector('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(post);s.querySelector('#status').textContent='コピーしました。'}catch{t.select();s.querySelector('#status').textContent='選択した文章を手動でコピーしてください。'}};s.querySelector('#share').onclick=()=>window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent(post),'_blank','noopener');s.querySelector('#retry').onclick=home}home();</script></html>
